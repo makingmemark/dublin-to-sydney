@@ -1,26 +1,62 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #f7f7f5;
+  --foreground: #0a0a0a;
+  --d2s-red: #9b0000;
+  --d2s-active: #c93a12;
+  --d2s-panel: #e8e8e4;
+  --d2s-ink: #111111;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --font-sans: var(--font-body);
+  --font-display: var(--font-display);
 }
 
 body {
-  background: var(--background);
+  background:
+    radial-gradient(ellipse 120% 80% at 10% -10%, rgba(155, 0, 0, 0.06), transparent 45%),
+    linear-gradient(180deg, #ffffff 0%, var(--background) 28%, #efeee8 100%);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  min-height: 100vh;
+}
+
+::selection {
+  background: var(--d2s-red);
+  color: #fff;
+}
+
+a {
+  color: inherit;
+}
+
+.prose-d2s p {
+  margin-bottom: 1rem;
+}
+
+.prose-d2s a {
+  color: var(--d2s-red);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.album-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 0.75rem;
+}
+
+.album-grid img {
+  width: 100%;
+  height: 110px;
+  object-fit: cover;
+  background: #ddd;
+}
+
+.site-footer {
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+  background: rgba(255, 255, 255, 0.7);
 }

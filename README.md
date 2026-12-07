@@ -1,36 +1,52 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Dublin to Sydney
 
-## Getting Started
+Rebuild of the early-2000s [dublintosydney.com](http://www.dublintosydney.com) site (PHP/Flash backup) as a Next.js App Router content site.
 
-First, run the development server:
+## Stack
+
+- Next.js (App Router) + TypeScript + Tailwind CSS v4
+- Pattern aligned with the Chonks web stack (App Router / TS / Tailwind), simplified for a static content archive
+
+## Font match
+
+The Flash header (`menu.swf`) used a wide geometric extended sans in the Microgramma / Eurostile family.
+
+**Chosen web font: [Michroma](https://fonts.google.com/specimen/Michroma)** — closest free Google Font for the logo wordmark and nav caps. Body copy uses Source Sans 3; mailing-list placeholder uses Special Elite for a ticket/typewriter feel.
+
+## Run locally
 
 ```bash
+cd ~/Documents/Sites/DublinToSydney
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+npm run build   # production build
+npm start       # serve production build
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Pages
 
-## Learn More
+| Route | Source |
+| --- | --- |
+| `/` | `home.php` intro |
+| `/route` | `Route/*Route.html` |
+| `/diary` + `/diary/[journey]/[slug]` | `Diary/**/*.htm(l)` |
+| `/photos` + `/photos/[journey]/[slug]` | `Pictures/**` |
+| `/videos` + `/videos/[journey]/[slug]` | `Videos/**` (FLV downloads) |
+| `/press` | `Press/press.html` + clippings / MP3s |
+| `/messages` | Placeholder for old Flash `Board/` |
+| `/contact` | `Contact/Contact.htm` |
+| Header mailing list → `POST /api/mailing-list` | `MailList/mailList.php` (local log for now) |
 
-To learn more about Next.js, take a look at the following resources:
+Media lives under `public/media/` (ported from `~/Documents/DublinToSydney/httpdocs`). Structured text/index data is in `content/*.json`.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Notes / follow-ups
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Videos** are original `.flv` files — browsers cannot play them inline until converted (e.g. to MP4).
+- **Messages** board was Flash + PHP; contact/mailing list cover outreach until a guestbook is added.
+- **Mailing list** appends to `data/subscribers.log` locally; wire a real provider before production.
+- Vercel/DNS deploy intentionally deferred.

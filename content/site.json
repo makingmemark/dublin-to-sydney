@@ -1,0 +1,29 @@
+{
+  "title": "Dublin to Sydney",
+  "tagline": "The website of Mark, Simon and Annesley — 3 Irish guys who successfully drove from Dublin, Ireland to Sydney, Australia.",
+  "intro": [
+    "This website follows their adventures from Ireland, across Europe, Russia, China, South-East Asia and Australia.",
+    "Read about how they managed to do it, view their photos and watch their videos.",
+    "About Ukrainian bribes, Russian Mafia encounters, camels in Kazakhstan snow deserts, when 3 became 2, when 2 became 3 again for a few days, Chinese bamboo bridges and of course, car problems."
+  ],
+  "memorial": "Our thoughts are with the family and friends of Valerio Daniel De Simoni of the Expedition Quad Squad.",
+  "lastUpdate": "",
+  "contacts": [
+    {
+      "name": "Simon Collins",
+      "place": "Dublin, Ireland",
+      "email": "scollins@ireland.com"
+    },
+    {
+      "name": "Mark Lowe",
+      "place": "Dublin, Ireland",
+      "email": "mark@marka.com.au"
+    },
+    {
+      "name": "Annesley Barker",
+      "place": "Dublin, Ireland",
+      "email": "annesleyB@hotmail.com"
+    }
+  ],
+  "fontNote": "Logo/menu display font: Michroma (Google Fonts) — closest free web match to the Flash-era Microgramma/Eurostile Extended geometric sans used in menu.swf."
+}

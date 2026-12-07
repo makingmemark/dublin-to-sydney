@@ -39,3 +39,11 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# local mailing-list captures
+/data/
+
+# OS
+.DS_Store
+/public/media/**/WS_FTP.LOG
+/public/media/**/filelist.xml

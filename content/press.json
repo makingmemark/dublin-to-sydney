@@ -1,0 +1,75 @@
+{
+  "items": [
+    {
+      "title": "Irish Echo (2/7/04)",
+      "body": "An article about the trip appeared in the Irish Echo (2/7/04).",
+      "images": [
+        "IrishEchoComp.jpg"
+      ]
+    },
+    {
+      "title": "Chengdu TV & newspapers",
+      "body": "While in Chengdu, China (31/12/02 – 4/1/03), Simon and Annesley were interviewed by 5 television stations and 7 newspapers.",
+      "images": [
+        "image024.jpg",
+        "image002.jpg"
+      ]
+    },
+    {
+      "title": "Irish Sun",
+      "body": "Article in the Irish Sun.",
+      "images": [
+        "SunGraphicsTop.jpg",
+        "SunTextBottom.jpg",
+        "press_files/image013.jpg",
+        "press_files/image014.jpg"
+      ]
+    },
+    {
+      "title": "Irish Independent Saturday Magazine",
+      "body": "Article in the Irish Independent Saturday Magazine.",
+      "images": [
+        "IndoTopHalfPage1.jpg",
+        "IndoBottomHalfPage1.jpg",
+        "IndoTopHalfPage2.jpg",
+        "IndoBottomHalfPage2.jpg"
+      ]
+    },
+    {
+      "title": "Sunday Independent / BMW ad",
+      "body": "Advertisement in the Sunday Independent, page 22 on 01/05/2005 (also online at iwantabmw.ie).",
+      "images": [
+        "bmwImageWeb.jpg"
+      ]
+    },
+    {
+      "title": "Ray D’Arcy — Today FM",
+      "body": "Radio interview with Ray D’Arcy of Today FM in Ireland.",
+      "audio": [
+        "RayDarcyInterview.mp3"
+      ]
+    },
+    {
+      "title": "Ray D’Arcy — 12 May 2005",
+      "body": "Second radio interview with Ray D’Arcy on May 12th 2005.",
+      "audio": [
+        "SecondRayDarcyInterview.mp3"
+      ]
+    },
+    {
+      "title": "BMW Ireland Magazine (Jan 2005)",
+      "body": "Featured in BMW Ireland’s Magazine in January 2005.",
+      "images": [
+        "BMWMagazinePage1.jpg",
+        "BMWMagazinePage2.jpg"
+      ]
+    },
+    {
+      "title": "Murphy and Gunn BMW weekend",
+      "body": "As part of BMW Ireland’s Used Car Weekend, the car was put on display at Murphy and Gunn BMW in Milltown.",
+      "images": [
+        "MurphyAndGunnWeekend.jpg"
+      ]
+    }
+  ]
+}
