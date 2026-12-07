@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { PageShell } from "@/components/PageShell";
 import { diaryEntries, journeyLabel, slugifyJourney } from "@/lib/content";
+import { sortJourneys, sortWithinJourney } from "@/lib/trip-order";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = { title: "Diary" };
@@ -13,12 +14,7 @@ export default function DiaryIndexPage() {
     byJourney.set(e.journey, list);
   }
 
-  const order = ["PlanningTheTrips", "DublinToSydney", "Australia", "SydneyToDublin"];
-
-  const journeys = [
-    ...order.filter((j) => byJourney.has(j)),
-    ...[...byJourney.keys()].filter((j) => !order.includes(j)),
-  ];
+  const journeys = sortJourneys([...byJourney.keys()]);
 
   return (
     <PageShell
@@ -27,10 +23,14 @@ export default function DiaryIndexPage() {
     >
       <div className="space-y-10">
         {journeys.map((journey) => {
-          const entries = byJourney.get(journey) || [];
+          const entries = sortWithinJourney(
+            journey,
+            byJourney.get(journey) || [],
+            (e) => e.slug,
+          );
           return (
             <section key={journey}>
-              <h2 className="font-[family-name:var(--font-body)] text-sm tracking-[0.16em] uppercase border-b border-black/10 pb-2 mb-4">
+              <h2 className="text-sm font-semibold tracking-[0.16em] uppercase border-b border-black/10 pb-2 mb-4">
                 {journeyLabel(journey)}
               </h2>
               <ul className="columns-1 sm:columns-2 gap-x-10 space-y-2">

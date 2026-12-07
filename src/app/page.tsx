@@ -35,7 +35,7 @@ export default function HomePage() {
               View photos
             </Link>
           </div>
-          <figure className="mt-10 mx-auto w-full max-w-xl">
+          <figure className="mt-10 mx-auto w-full max-w-3xl">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/media/press/bmwImageWeb.jpg"

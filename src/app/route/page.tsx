@@ -10,14 +10,23 @@ function routeImageSrc(routeSource: string, img: string) {
   return `/media/route/${baseDir}${cleaned}`;
 }
 
+/** Trip order: Dublin → Sydney first, then Sydney → Dublin. */
+function routeRank(id: string) {
+  if (id.includes("sydney-to-dublin")) return 1;
+  if (id.includes("dublin-to-sydney")) return 0;
+  return 99;
+}
+
 export default function RoutePage() {
+  const routes = [...routeEntries].sort((a, b) => routeRank(a.id) - routeRank(b.id));
+
   return (
     <PageShell
       title="Route"
       lead="The planned and travelled routes for Dublin → Sydney and the later Sydney → Dublin journey."
     >
       <div className="space-y-12">
-        {routeEntries.map((route) => (
+        {routes.map((route) => (
           <article key={route.id} className="border-t border-black/10 pt-8">
             <h2 className="font-[family-name:var(--font-body)] text-sm tracking-[0.16em] uppercase">
               {route.title}
