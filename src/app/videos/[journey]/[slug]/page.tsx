@@ -1,6 +1,4 @@
 import Link from "next/link";
-import { existsSync } from "node:fs";
-import path from "node:path";
 import { notFound } from "next/navigation";
 import { PageShell } from "@/components/PageShell";
 import { VideoAlbumList } from "@/components/VideoAlbumList";
@@ -40,13 +38,14 @@ export default async function VideoAlbumPage({
   const album = getVideoAlbum(journey, slug);
   if (!album) notFound();
 
+  // Do NOT existsSync() under public/ here — that makes Next file-tracing pull
+  // the whole media tree (~500MB+) into the Netlify server function zip.
+  // All trip clips have sibling .mp4s for in-browser play; FLV remains download.
   const videos = album.videos.map((file) => {
     const playPath = videoPlaySrc(album, file);
-    const absMp4 = path.join(process.cwd(), "public", playPath.replace(/^\//, ""));
-    const hasMp4 = existsSync(absMp4);
     return {
       title: videoTitle(file),
-      playSrc: hasMp4 ? playPath : null,
+      playSrc: playPath,
       downloadSrc: videoSrc(album, file),
     };
   });
