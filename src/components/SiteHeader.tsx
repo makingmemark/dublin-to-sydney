@@ -3,7 +3,6 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Logo } from "./Logo";
-import { MailingListForm } from "./MailingListForm";
 import { NAV_ITEMS } from "@/lib/nav";
 
 function isActive(pathname: string, href: string) {
@@ -25,12 +24,7 @@ export function SiteHeader() {
         }}
       />
       <div className="relative mx-auto max-w-6xl px-4 pt-5 pb-3 sm:px-6">
-        <div className="flex flex-col gap-4 lg:flex-row lg:items-start lg:justify-between">
-          <Logo />
-          <div className="lg:pt-1 lg:shrink-0">
-            <MailingListForm />
-          </div>
-        </div>
+        <Logo />
 
         <nav
           aria-label="Primary"
