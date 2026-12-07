@@ -18,7 +18,7 @@ export default function HomePage() {
           <p className="font-[family-name:var(--font-logo)] text-[11px] tracking-[0.35em] text-[var(--d2s-red)] uppercase mb-5">
             Dublin → Sydney
           </p>
-          <h1 className="font-[family-name:var(--font-logo)] text-[clamp(1.6rem,5vw,2.75rem)] tracking-[0.06em] uppercase text-black leading-[1.15]">
+          <h1 className="font-[family-name:var(--font-logo)] text-[clamp(0.9rem,2.75vw,1.5rem)] tracking-[0.06em] uppercase text-black leading-[1.15]">
             Dublin to Sydney
           </h1>
           <p className="mt-6 text-[17px] leading-relaxed text-black/80 font-[family-name:var(--font-body)]">
