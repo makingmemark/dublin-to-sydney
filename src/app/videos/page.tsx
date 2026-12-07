@@ -22,7 +22,7 @@ export default function VideosIndexPage() {
   return (
     <PageShell
       title="Videos"
-      lead="Original trip videos are Flash Video (.flv). Modern browsers cannot play FLV natively — downloads are listed until a conversion pass is done."
+      lead="Trip videos converted to MP4 for in-browser playback. Original FLV downloads remain available on each album page."
     >
       <div className="space-y-10">
         {journeys.map((journey) => {

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { PageShell } from "@/components/PageShell";
+import { PhotoAlbumGrid } from "@/components/PhotoAlbumGrid";
 import {
   getPhotoAlbum,
   journeyLabel,
@@ -35,6 +36,11 @@ export default async function PhotoAlbumPage({
   const album = getPhotoAlbum(journey, slug);
   if (!album) notFound();
 
+  const images = album.images.map((file) => ({
+    src: photoSrc(album, file),
+    alt: file.replace(/\.[^.]+$/, "").replace(/_/g, " "),
+  }));
+
   return (
     <PageShell title={album.title} lead={`${journeyLabel(album.journey)} · ${album.count} photos`}>
       <p className="mb-6 text-sm">
@@ -42,14 +48,7 @@ export default async function PhotoAlbumPage({
           ← All photo albums
         </Link>
       </p>
-      <div className="album-grid">
-        {album.images.map((file) => (
-          <a key={file} href={photoSrc(album, file)} target="_blank" rel="noreferrer">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={photoSrc(album, file)} alt={file} loading="lazy" />
-          </a>
-        ))}
-      </div>
+      <PhotoAlbumGrid images={images} />
     </PageShell>
   );
 }

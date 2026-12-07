@@ -1,12 +1,17 @@
 import Link from "next/link";
+import { existsSync } from "node:fs";
+import path from "node:path";
 import { notFound } from "next/navigation";
 import { PageShell } from "@/components/PageShell";
+import { VideoAlbumList } from "@/components/VideoAlbumList";
 import {
   getVideoAlbum,
   journeyLabel,
   slugifyJourney,
   videoAlbumEntries,
+  videoPlaySrc,
   videoSrc,
+  videoTitle,
 } from "@/lib/content";
 
 export function generateStaticParams() {
@@ -35,30 +40,30 @@ export default async function VideoAlbumPage({
   const album = getVideoAlbum(journey, slug);
   if (!album) notFound();
 
+  const videos = album.videos.map((file) => {
+    const playPath = videoPlaySrc(album, file);
+    const absMp4 = path.join(process.cwd(), "public", playPath.replace(/^\//, ""));
+    const hasMp4 = existsSync(absMp4);
+    return {
+      title: videoTitle(file),
+      playSrc: hasMp4 ? playPath : null,
+      downloadSrc: videoSrc(album, file),
+    };
+  });
+
+  const playable = videos.filter((v) => v.playSrc).length;
+
   return (
     <PageShell
       title={album.title}
-      lead={`${journeyLabel(album.journey)} · ${album.count} FLV files (download / convert to play in-browser)`}
+      lead={`${journeyLabel(album.journey)} · ${album.count} clips (${playable} playable in-browser)`}
     >
       <p className="mb-6 text-sm">
         <Link href="/videos" className="text-[var(--d2s-red)] underline underline-offset-2">
           ← All video albums
         </Link>
       </p>
-      <ul className="space-y-2 max-w-2xl">
-        {album.videos.map((file) => (
-          <li key={file} className="flex items-center justify-between gap-4 border-b border-black/5 py-2">
-            <span className="text-sm break-all">{file.replace(/\.flv$/i, "").replace(/_/g, " ")}</span>
-            <a
-              href={videoSrc(album, file)}
-              className="shrink-0 font-[family-name:var(--font-body)] text-[10px] tracking-[0.16em] text-[var(--d2s-red)]"
-              download
-            >
-              DOWNLOAD
-            </a>
-          </li>
-        ))}
-      </ul>
+      <VideoAlbumList videos={videos} />
     </PageShell>
   );
 }

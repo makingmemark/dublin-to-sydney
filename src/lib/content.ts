@@ -81,3 +81,12 @@ export function photoSrc(album: PhotoAlbum, file: string) {
 export function videoSrc(album: VideoAlbum, file: string) {
   return `/media/videos/${album.journey}/${album.folder}/${file}`;
 }
+
+export function videoPlaySrc(album: VideoAlbum, flvFile: string) {
+  const base = flvFile.replace(/\.flv$/i, "");
+  return `/media/videos/${album.journey}/${album.folder}/${base}.mp4`;
+}
+
+export function videoTitle(file: string) {
+  return file.replace(/\.flv$/i, "").replace(/_/g, " ");
+}
