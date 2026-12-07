@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     template: "%s · Dublin to Sydney",
   },
   description:
-    "Mark, Simon and Annesley — three Irish guys who drove from Dublin to Sydney. Diary, photos, videos and press from the road.",
+    "Simon, Annesley and Mark — three Irish guys who drove from Dublin to Sydney. Diary, photos, videos and press from the road.",
   keywords: [
     "Dublin to Sydney",
     "road trip",

@@ -11,8 +11,8 @@ export default function MessagesPage() {
     >
       <div className="max-w-2xl space-y-4 bg-white/60 border border-black/10 p-6">
         <p>
-          In the early-2000s site, visitors could register and leave messages for Mark, Simon and
-          Annesley via a Flash/PHP board.
+          In the early-2000s site, visitors could register and leave messages for Simon, Annesley and
+          Mark via a Flash/PHP board.
         </p>
         <p>
           For now, please use the{" "}
