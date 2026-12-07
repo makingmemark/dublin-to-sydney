@@ -29,7 +29,7 @@ export default function VideosIndexPage() {
           const albums = byJourney.get(journey) || [];
           return (
             <section key={journey}>
-              <h2 className="font-[family-name:var(--font-logo)] text-sm tracking-[0.16em] uppercase border-b border-black/10 pb-2 mb-4">
+              <h2 className="font-[family-name:var(--font-body)] text-sm tracking-[0.16em] uppercase border-b border-black/10 pb-2 mb-4">
                 {journeyLabel(journey)}
               </h2>
               <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
@@ -39,7 +39,7 @@ export default function VideosIndexPage() {
                       href={`/videos/${slugifyJourney(a.journey)}/${a.slug}`}
                       className="block border border-black/10 bg-white/70 px-4 py-3 hover:border-[var(--d2s-red)] transition-colors"
                     >
-                      <span className="font-[family-name:var(--font-logo)] text-[11px] tracking-[0.14em] uppercase">
+                      <span className="font-[family-name:var(--font-body)] text-[11px] tracking-[0.14em] uppercase">
                         {a.title}
                       </span>
                       <span className="mt-1 block text-xs text-black/50">{a.count} videos</span>

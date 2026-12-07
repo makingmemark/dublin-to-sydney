@@ -11,7 +11,7 @@ Rebuild of the early-2000s [dublintosydney.com](http://www.dublintosydney.com) s
 
 The Flash header (`menu.swf`) logo used a wide techno extended display face.
 
-**Chosen font: Frozdotre-Regular** (Ray Larabie / Typodermic) — Mark-confirmed match (or extremely close). Self-hosted under `public/fonts/frozdotre/` and `src/fonts/` (CC0 / public domain; free for personal use). Used for the logo wordmark and Flash-era header chrome (mailing list label / submit, section titles). Nav + body stay readable with Source Sans 3; mailing-list placeholder uses Special Elite.
+**Logo font: Frozdotre-Regular** (Ray Larabie / Typodermic) — Mark-confirmed match. Self-hosted under `public/fonts/frozdotre/` and `src/fonts/` (CC0 / public domain). Used **only** on the header logo wordmark. Everything else (nav, headings, buttons, CTAs) uses Source Sans 3.
 
 ## Run locally
 

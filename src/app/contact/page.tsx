@@ -13,7 +13,7 @@ export default function ContactPage() {
       <ul className="space-y-8 text-center max-w-lg mx-auto">
         {siteMeta.contacts.map((c) => (
           <li key={c.email}>
-            <p className="font-[family-name:var(--font-logo)] text-sm tracking-[0.16em] uppercase">
+            <p className="font-[family-name:var(--font-body)] text-sm tracking-[0.16em] uppercase">
               {c.name}
             </p>
             <p className="mt-1 text-sm text-black/60">({c.place})</p>

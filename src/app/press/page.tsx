@@ -10,7 +10,7 @@ export default function PressPage() {
       <div className="space-y-14">
         {pressContent.items.map((item) => (
           <article key={item.title} className="border-t border-black/10 pt-8">
-            <h2 className="font-[family-name:var(--font-logo)] text-sm tracking-[0.16em] uppercase text-black">
+            <h2 className="font-[family-name:var(--font-body)] text-sm tracking-[0.16em] uppercase text-black">
               {item.title}
             </h2>
             <p className="mt-3 max-w-3xl text-black/80">{item.body}</p>

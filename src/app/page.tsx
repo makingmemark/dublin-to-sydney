@@ -15,34 +15,31 @@ export default function HomePage() {
           }}
         />
         <div className="relative mx-auto max-w-3xl px-4 py-16 sm:px-6 sm:py-24 text-center">
-          <p className="font-[family-name:var(--font-logo)] text-[11px] tracking-[0.35em] text-[var(--d2s-red)] uppercase mb-5">
+          <h1 className="text-[11px] font-semibold tracking-[0.35em] text-[var(--d2s-red)] uppercase mb-5">
             Dublin → Sydney
-          </p>
-          <h1 className="font-[family-name:var(--font-logo)] text-[clamp(0.9rem,2.75vw,1.5rem)] tracking-[0.06em] uppercase text-black leading-[1.15]">
-            Dublin to Sydney
           </h1>
-          <p className="mt-6 text-[17px] leading-relaxed text-black/80 font-[family-name:var(--font-body)]">
+          <p className="text-[17px] leading-relaxed text-black/80">
             {siteMeta.tagline}
           </p>
           <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
             <Link
               href="/diary"
-              className="inline-flex items-center border border-black px-5 py-2.5 font-[family-name:var(--font-logo)] text-[11px] tracking-[0.22em] text-black hover:border-[var(--d2s-red)] hover:text-[var(--d2s-red)] transition-colors"
+              className="inline-flex items-center border border-black px-5 py-2.5 text-[11px] font-semibold tracking-[0.22em] uppercase text-black hover:border-[var(--d2s-red)] hover:text-[var(--d2s-red)] transition-colors"
             >
-              READ THE DIARY
+              Read the diary
             </Link>
             <Link
               href="/photos"
-              className="inline-flex items-center border border-black px-5 py-2.5 font-[family-name:var(--font-logo)] text-[11px] tracking-[0.22em] text-black hover:border-[var(--d2s-red)] hover:text-[var(--d2s-red)] transition-colors"
+              className="inline-flex items-center border border-black px-5 py-2.5 text-[11px] font-semibold tracking-[0.22em] uppercase text-black hover:border-[var(--d2s-red)] hover:text-[var(--d2s-red)] transition-colors"
             >
-              VIEW PHOTOS
+              View photos
             </Link>
           </div>
         </div>
       </section>
 
       <section className="mx-auto max-w-3xl px-4 py-12 sm:px-6">
-        <div className="space-y-4 text-[15px] leading-relaxed text-black/85 font-[family-name:var(--font-body)] text-center">
+        <div className="space-y-4 text-[15px] leading-relaxed text-black/85 text-center">
           {siteMeta.intro.map((p) => (
             <p key={p}>{p}</p>
           ))}

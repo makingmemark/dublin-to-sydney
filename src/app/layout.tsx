@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
-import { Source_Sans_3, Special_Elite } from "next/font/google";
+import { Source_Sans_3 } from "next/font/google";
 import { SiteHeader } from "@/components/SiteHeader";
 import "./globals.css";
 
@@ -14,12 +14,6 @@ const logo = localFont({
 const body = Source_Sans_3({
   subsets: ["latin"],
   variable: "--font-body",
-});
-
-const ticket = Special_Elite({
-  weight: "400",
-  subsets: ["latin"],
-  variable: "--font-ticket",
 });
 
 export const metadata: Metadata = {
@@ -40,10 +34,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html
-      lang="en"
-      className={`${logo.variable} ${body.variable} ${ticket.variable} h-full`}
-    >
+    <html lang="en" className={`${logo.variable} ${body.variable} h-full`}>
       <body className="min-h-full flex flex-col antialiased font-[family-name:var(--font-body)]">
         <SiteHeader />
         {children}
