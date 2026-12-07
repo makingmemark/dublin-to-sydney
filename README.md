@@ -46,7 +46,7 @@ Media lives under `public/media/` (ported from `~/Documents/DublinToSydney/httpd
 
 ## Notes / follow-ups
 
-- **Videos:** all 125 FLVs re-encoded to MP4 with Homebrew `ffmpeg` for in-browser play (FLV download kept). The purple “X” overlay is already burned into the **original 2004 FLV files** in the PHP backup — re-encoding cannot remove it.
+- **Videos:** all 125 FLVs re-encoded to browser MP4s with Homebrew `ffmpeg`. The purple diagonal “X” is burned into the 2004 source FLVs (trial converter); `scripts/clean_purple_x.py` inpaints that X while remuxing original audio. FLV downloads are kept alongside.
 - **Messages** board was Flash + PHP; contact/mailing list cover outreach until a guestbook is added.
 - **Mailing list** appends to `data/subscribers.log` locally; wire a real provider before production.
 - Vercel/DNS deploy intentionally deferred.
