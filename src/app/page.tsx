@@ -27,7 +27,7 @@ export default function HomePage() {
           <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
             <Link
               href="/diary"
-              className="inline-flex items-center bg-black text-white px-5 py-2.5 font-[family-name:var(--font-logo)] text-[11px] tracking-[0.22em] hover:bg-[var(--d2s-red)] transition-colors"
+              className="inline-flex items-center border border-black px-5 py-2.5 font-[family-name:var(--font-logo)] text-[11px] tracking-[0.22em] text-black hover:border-[var(--d2s-red)] hover:text-[var(--d2s-red)] transition-colors"
             >
               READ THE DIARY
             </Link>
