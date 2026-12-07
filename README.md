@@ -46,7 +46,7 @@ Media lives under `public/media/` (ported from `~/Documents/DublinToSydney/httpd
 
 ## Notes / follow-ups
 
-- **Videos** are original `.flv` files — browsers cannot play them inline until converted (e.g. to MP4).
+- **Videos:** all 125 FLVs re-encoded to MP4 with Homebrew `ffmpeg` for in-browser play (FLV download kept). The purple “X” overlay is already burned into the **original 2004 FLV files** in the PHP backup — re-encoding cannot remove it.
 - **Messages** board was Flash + PHP; contact/mailing list cover outreach until a guestbook is added.
 - **Mailing list** appends to `data/subscribers.log` locally; wire a real provider before production.
 - Vercel/DNS deploy intentionally deferred.
