@@ -1,5 +1,7 @@
-# Next.js on Netlify (OpenNext adapter applied automatically).
-# Do not pin @netlify/plugin-nextjs unless we need a fixed adapter version.
+# Next.js on Netlify (OpenNext via @netlify/plugin-nextjs).
+# Site must have the Essential Next.js plugin enabled (UI/API). Without it,
+# publishing `.next` is a static shell with no SSR handler → production 404.
+# Do not pin @netlify/plugin-nextjs in package.json unless deliberately locking.
 
 [build]
   command = "npm run build"
