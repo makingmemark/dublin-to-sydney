@@ -30,7 +30,7 @@ export default function DiaryIndexPage() {
           const entries = byJourney.get(journey) || [];
           return (
             <section key={journey}>
-              <h2 className="font-[family-name:var(--font-display)] text-sm tracking-[0.16em] uppercase border-b border-black/10 pb-2 mb-4">
+              <h2 className="font-[family-name:var(--font-logo)] text-sm tracking-[0.16em] uppercase border-b border-black/10 pb-2 mb-4">
                 {journeyLabel(journey)}
               </h2>
               <ul className="columns-1 sm:columns-2 gap-x-10 space-y-2">

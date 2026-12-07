@@ -19,7 +19,7 @@ export default function RoutePage() {
       <div className="space-y-12">
         {routeEntries.map((route) => (
           <article key={route.id} className="border-t border-black/10 pt-8">
-            <h2 className="font-[family-name:var(--font-display)] text-sm tracking-[0.16em] uppercase">
+            <h2 className="font-[family-name:var(--font-logo)] text-sm tracking-[0.16em] uppercase">
               {route.title}
             </h2>
             {route.images?.length ? (

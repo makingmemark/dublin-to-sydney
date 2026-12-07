@@ -9,9 +9,9 @@ Rebuild of the early-2000s [dublintosydney.com](http://www.dublintosydney.com) s
 
 ## Font match
 
-The Flash header (`menu.swf`) used a wide geometric extended sans in the Microgramma / Eurostile family.
+The Flash header (`menu.swf`) logo used a wide techno extended display face.
 
-**Chosen web font: [Michroma](https://fonts.google.com/specimen/Michroma)** — closest free Google Font for the logo wordmark and nav caps. Body copy uses Source Sans 3; mailing-list placeholder uses Special Elite for a ticket/typewriter feel.
+**Chosen font: Frozdotre-Regular** (Ray Larabie / Typodermic) — Mark-confirmed match (or extremely close). Self-hosted under `public/fonts/frozdotre/` and `src/fonts/` (CC0 / public domain; free for personal use). Used for the logo wordmark and Flash-era header chrome (mailing list label / submit, section titles). Nav + body stay readable with Source Sans 3; mailing-list placeholder uses Special Elite.
 
 ## Run locally
 

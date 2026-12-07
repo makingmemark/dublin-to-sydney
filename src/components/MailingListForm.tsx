@@ -35,7 +35,7 @@ export function MailingListForm() {
 
   return (
     <form onSubmit={onSubmit} className="mailing-list w-full max-w-[220px]">
-      <label className="block font-[family-name:var(--font-display)] text-[10px] tracking-[0.28em] text-black mb-1.5">
+      <label className="block font-[family-name:var(--font-logo)] text-[10px] tracking-[0.28em] text-black mb-1.5">
         MAILING LIST
       </label>
       <input
@@ -59,7 +59,7 @@ export function MailingListForm() {
         <button
           type="submit"
           disabled={status === "loading"}
-          className="font-[family-name:var(--font-display)] text-[11px] tracking-[0.22em] text-black hover:text-[var(--d2s-active)] disabled:opacity-50"
+          className="font-[family-name:var(--font-logo)] text-[11px] tracking-[0.22em] text-black hover:text-[var(--d2s-active)] disabled:opacity-50"
         >
           {status === "loading" ? "…" : "SUBMIT"}
         </button>

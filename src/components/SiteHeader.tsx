@@ -41,13 +41,13 @@ export function SiteHeader() {
             return (
               <span key={item.href} className="inline-flex items-center">
                 {i > 0 ? (
-                  <span className="mx-1.5 text-black/30 font-[family-name:var(--font-display)] text-[10px]" aria-hidden>
+                  <span className="mx-1.5 text-black/30 text-[10px] font-semibold" aria-hidden>
                     /
                   </span>
                 ) : null}
                 <Link
                   href={item.href}
-                  className={`font-[family-name:var(--font-display)] text-[11px] sm:text-[12px] tracking-[0.18em] transition-colors ${
+                  className={`text-[11px] sm:text-[12px] font-semibold tracking-[0.18em] uppercase transition-colors ${
                     active
                       ? "text-[var(--d2s-active)]"
                       : "text-black hover:text-[var(--d2s-red)]"

@@ -51,7 +51,7 @@ export default async function VideoAlbumPage({
             <span className="text-sm break-all">{file.replace(/\.flv$/i, "").replace(/_/g, " ")}</span>
             <a
               href={videoSrc(album, file)}
-              className="shrink-0 font-[family-name:var(--font-display)] text-[10px] tracking-[0.16em] text-[var(--d2s-red)]"
+              className="shrink-0 font-[family-name:var(--font-logo)] text-[10px] tracking-[0.16em] text-[var(--d2s-red)]"
               download
             >
               DOWNLOAD
