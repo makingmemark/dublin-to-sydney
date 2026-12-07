@@ -38,8 +38,8 @@ export default function HomePage() {
           <figure className="mt-10 mx-auto w-full max-w-xl">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/media/route/DublinToSydney/DublinToSydneyRoute_files/image002.jpg"
-              alt="Dublin to Sydney route map"
+              src="/media/press/bmwImageWeb.jpg"
+              alt="BMW Ireland advertisement featuring the Dublin to Sydney car"
               className="w-full h-auto border border-black/10 bg-[var(--d2s-panel)]"
             />
           </figure>
